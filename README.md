@@ -10,6 +10,13 @@ Exposé : **Les glucocorticoïdes**
 4. Applications thérapeutiques
 5. Effets indésirables
 
+## Participants
+
+- **kawtar-ben21** : création du dépôt et dépôt de l'exposé
+- **Marwa_maz** : première modification (README)
+- **fatma fatma** : ajout du plan de l'exposé
+- **milainisabah_code** : ajout de la section Participants
+
 ## Modification
 
-- Dernière mise à jour du projet par **fatma fatma** — 16/12/2026
+- Dernière mise à jour du projet par **milainisabah_code** — 16/12/2026
